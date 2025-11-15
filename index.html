@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unsplash Search – CPIT-405 Assignment</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="CPIT-405: Fetch images from Unsplash using XHR, fetch promises, and async/await." />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Unsplash Image Search</h1>
+    <p class="subtitle">Three fetch methods: XHR • fetch() Promises • async/await</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <label for="q" class="sr-only">Search</label>
+      <input id="q" type="search" placeholder="e.g., cars, desert, mountains…" />
+      <button id="btnSearch" class="btn primary">🔎 Search</button>
+      <button id="btnSample" class="btn">✨ Try “desert”</button>
+
+      <fieldset class="methods">
+        <legend>Fetch method</legend>
+        <label><input type="radio" name="method" value="xhr" checked /> XHR</label>
+        <label><input type="radio" name="method" value="fetch" /> fetch (Promises)</label>
+        <label><input type="radio" name="method" value="async" /> fetch (async/await)</label>
+      </fieldset>
+    </section>
+
+    <section id="status" class="status" aria-live="polite"></section>
+
+    <section class="grid" id="grid"><!-- cards injected here --></section>
+
+    <nav class="pager" id="pager" hidden>
+      <button id="prev" class="btn">&larr; Prev</button>
+      <span id="pageInfo"></span>
+      <button id="next" class="btn">Next &rarr;</button>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <small>CPIT-405 — Frontend Only — Unsplash API /search/photos</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
